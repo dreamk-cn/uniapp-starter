@@ -67,7 +67,7 @@
     @click-left="goBack"
   >
     <template v-if="isNeedLeft" #left>
-      <slot name="left"> <wd-icon name="thin-arrow-left" size="18px" /> </slot>
+      <slot name="left"> <wd-icon name="left" size="18px" /> </slot>
     </template>
 
     <template #title>
